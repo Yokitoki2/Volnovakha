@@ -18,13 +18,13 @@ const LINKS = {
 
 /* Название, которое показывается на сайте для каждого домена */
 const NAMES = {
-    "kaifaclub.online":    "Kaif Food",
-    "kaifalab.online":     "Kaif Food",
-    "kaifalife.online":    "Kaif Food",
-    "kaifamarket.online":  "Kaif Food",
-    "kaifaplace.online":   "Kaif Food",
-    "kaifashop.online":    "Kaif Food",
-    "kayfamix.online":     "Kaif Food",
+    "kaifaclub.online":    "KAIFAMIX",
+    "kaifalab.online":     "KAIFAMIX",
+    "kaifalife.online":    "KAIFAMIX",
+    "kaifamarket.online":  "KAIFAMIX",
+    "kaifaplace.online":   "KAIFAMIX",
+    "kaifashop.online":    "KAIFAMIX",
+    "kayfamix.online":     "KAIFAMIX",
 
-    "default":             "Kaif Food"
+    "default":             "KAIFAMIX"
 };
